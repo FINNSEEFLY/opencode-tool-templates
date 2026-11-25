@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Unreleased
+
+### Changed
+
+- Tested against `@opencode/plugin` 2.4.1.
+- OpenCode 2.4.0 renamed `experimental_image_generate` to `generate_image`; target allowlists and `template_call` must use the new tool name.
+
 ## 0.1.0 - 2026-11-22
 
 ### Added

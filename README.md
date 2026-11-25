@@ -9,6 +9,9 @@ and small `$params` values. It can also assemble templates into text or files.
 
 Requires OpenCode 2.3.2+.
 
+OpenCode 2.4.0 renamed `experimental_image_generate` to `generate_image`.
+Use the new name in `allowedTools`, `deniedTools`, and `template_call`.
+
 ## Quick start
 
 Install from npm:
