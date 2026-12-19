@@ -2,8 +2,7 @@
 
 All notable changes to this project are documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
 
@@ -23,8 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `template_build` — assemble a template object into text or write it to a file.
 - Template objects: `$inline`, `$file`, and flat `$parts` chains; plain strings are literals, nested `$parts` is rejected, and `$file` templates must be valid UTF-8 text.
 - `$params` on template objects, chains, and parts, with shallow part-level overrides.
-- A top-level `params` input for `template_call`, shared by every template
-  object in `args`; template and part `$params` override it.
+- A top-level `params` input for `template_call`, shared by every template object in `args`; template and part `$params` override it.
 - `$type` conversion to string, number, boolean, or JSON; whole-`args` template objects default to JSON, and empty numeric renders are rejected.
 - `$separator` and `$skipEmpty` for chains, with configurable defaults.
 - `args` as an object or JSON object string, including whole-arguments template objects.
@@ -41,12 +39,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Configuration options for namespace, paths, target allow/deny, separators, output formats, skill registration, and limits.
 - Bundled `SKILL.md` and user docs for the tool reference, use cases, configuration, installation, security model, limitations, and development.
 - Bun test suite, lint, typecheck, and GitHub Actions CI.
-- Render failures use normalized diagnostics: missing variables name the source
-  and line and point at `$params` when applicable; unknown helpers list the
-  allowed helpers; partials are reported as unsupported; `$parts` failures are
-  reported once.
+- Render failures use normalized diagnostics: missing variables name the source and line and point at `$params` when applicable; unknown helpers list the allowed helpers; partials are reported as unsupported; `$parts` failures are reported once.
 - A top-level `$params` in `args` fails with a placement hint.
-- Non-Error object throws are described with bounded JSON; circular values
-  report `[unserializable object]`.
-- Tool descriptions include compact examples and the plain-string literal
-  warning.
+- Non-Error object throws are described with bounded JSON; circular values report `[unserializable object]`.
+- Tool descriptions include compact examples and the plain-string literal warning.
