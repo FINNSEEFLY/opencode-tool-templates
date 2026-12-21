@@ -4,12 +4,14 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## 0.1.1 - 2026-12-21
 
 ### Changed
 
-- Tested against `@opencode/plugin` 2.4.1.
+- Tested against `@opencode/plugin` 2.6.6.
 - OpenCode 2.4.0 renamed `experimental_image_generate` to `generate_image`; target allowlists and `template_call` must use the new tool name.
+- Replaced removed `subagent_steer` references in `template_call` descriptions, errors, and docs with the built-in `read` tool.
+- Removed the obsolete `background` argument from the bundled `SKILL.md` subagent example.
 
 ## 0.1.0 - 2026-11-22
 

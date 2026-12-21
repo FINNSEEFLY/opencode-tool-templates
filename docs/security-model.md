@@ -55,7 +55,7 @@ The target's `execute.before` and `execute.after` hooks do **not** run. Do not r
 - `template_call` may never target itself.
 - `template_build` does not call tools, so target policy does not apply.
 
-Invalid entries are rejected instead of silently widening the list. Use target names such as `subagent` or `subagent_steer`. An allow entry must match the exact name; a deny entry blocks the target in any letter case.
+Invalid entries are rejected instead of silently widening the list. Use target names such as `subagent` or `read`. An allow entry must match the exact name; a deny entry blocks the target in any letter case.
 
 ## Target input validation
 

@@ -4,7 +4,7 @@ OpenCode V2 plugin that renders Handlebars templates into tool-call arguments an
 
 > Plugin ID: `tool-templates`. Default tool namespace: `template`.
 
-Requires OpenCode 2.3.2+.
+Requires OpenCode 2.3.2+; tested against 2.6.6.
 
 OpenCode 2.4.0 renamed `experimental_image_generate` to `generate_image`. Use the new name in `allowedTools`, `deniedTools`, and `template_call`.
 

@@ -44,9 +44,7 @@ const requireToolName = (value: unknown): string => {
   }
   const name = value.trim();
   if (!isEffectiveToolName(name)) {
-    return toolError(
-      "tool must name the target exactly, e.g. subagent or subagent_steer.",
-    );
+    return toolError("tool must name the target exactly, e.g. subagent or read.");
   }
   return name;
 };

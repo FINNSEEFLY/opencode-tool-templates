@@ -124,14 +124,13 @@ Render Handlebars templates into another tool's arguments and call that tool in 
     "agent": "general",
     "description": "Implement auth",
     "prompt": { "$file": "templates/task.md" },
-    "background": true,
   },
 }
 ```
 
 ### Inputs
 
-- `tool` — target tool name, e.g. `subagent` or `subagent_steer`.
+- `tool` — target tool name, e.g. `subagent` or `read`.
 - `args` — object or JSON object string. Values may be template objects.
 - `params` — object. Values shared by every template object in `args`.
 - `format` — `text` or `json`; see Text vs JSON.

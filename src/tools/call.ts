@@ -25,7 +25,7 @@ export const registerCallTool = (editor: ToolEditor, deps: DispatchDeps) => {
     description: [
       "Render Handlebars templates into another tool's arguments and call that tool in one step.",
       "Use it when a prompt or argument is large, reusable, or stored in a file, so the model does not repeat it.",
-      "Target tools are addressed by exact name, e.g. subagent or subagent_steer.",
+      "Target tools are addressed by exact name, e.g. subagent or read.",
       'Plain strings are literal. Wrap templates in {"$inline":"..."} or {"$file":"path"}; use {"$parts":[...]} for a flat chain.',
       'Example: {"tool":"subagent","params":{"task":"auth"},"args":{"agent":"general","description":"Task","prompt":{"$inline":"Do {{task}}"}}}.',
       '"params" shares values across args; "$params" on a template or part overrides them.',
@@ -39,7 +39,7 @@ export const registerCallTool = (editor: ToolEditor, deps: DispatchDeps) => {
         tool: {
           type: "string",
           minLength: 1,
-          description: "Exact target tool name, e.g. subagent or subagent_steer.",
+          description: "Exact target tool name, e.g. subagent or read.",
         },
         args: {
           anyOf: [{ type: "object", additionalProperties: true }, { type: "string" }],

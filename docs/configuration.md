@@ -190,7 +190,7 @@ Restrict target tools:
     {
       "package": "opencode-tool-templates",
       "options": {
-        "allowedTools": ["subagent", "subagent_steer"],
+        "allowedTools": ["subagent", "read"],
         "deniedTools": ["shell", "edit"],
       },
     },

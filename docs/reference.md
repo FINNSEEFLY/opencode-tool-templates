@@ -2,7 +2,7 @@
 
 The plugin registers two tools under a namespace. With the default namespace `template`, the names are `template_call` and `template_build`. Namespace segments may contain letters, digits, underscores, and hyphens. Dots separate segments and become underscores in registered tool names. Other characters fail configuration. In Code Mode, call them as `tools.template.call` and `tools.template.build`.
 
-A target name is a tool's registered name, such as `subagent` or `subagent_steer`.
+A target name is a tool's registered name, such as `subagent` or `read`.
 
 Inputs marked `?` are optional; unknown properties are rejected.
 
@@ -13,7 +13,7 @@ Inputs marked `?` are optional; unknown properties are rejected.
 
 ## template_call
 
-Render Handlebars templates into another tool's arguments and call that tool in one step. The target is addressed by that name, such as `subagent` or `subagent_steer`.
+Render Handlebars templates into another tool's arguments and call that tool in one step. The target is addressed by that name, such as `subagent` or `read`.
 
 ### Inputs
 

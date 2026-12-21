@@ -1,6 +1,6 @@
 {
   "name": "opencode-tool-templates",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenCode V2 plugin that renders Handlebars templates into another tool's arguments, calls that tool, and assembles template objects into text or files.",
   "author": "Maxim Matsiushonak",
   "license": "MIT",
@@ -66,7 +66,7 @@
     }
   },
   "devDependencies": {
-    "@opencode/plugin": "^2.4.1",
+    "@opencode/plugin": "^2.6.6",
     "@types/bun": "^1.4.3",
     "@types/node": "^26.6.5",
     "@types/picomatch": "^4.0.3",
